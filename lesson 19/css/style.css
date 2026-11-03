@@ -1,0 +1,97 @@
+.container{
+    display: flex;
+    background: rgb(86, 86, 156);
+    
+}
+
+.container div{
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+}
+
+.container div:nth-child(3){
+    order:1
+}
+.container2{
+    
+    display: flex;
+    background: rgb(213, 213, 224);
+    flex-direction: column;
+}
+
+.container2 div{
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+}
+
+
+.container3{
+    
+    display: flex;
+    background: rgb(213, 213, 224);
+    flex-direction: column-reverse;
+    
+}
+
+.container3 div{
+    background-color: rgb(240, 37, 37);
+    margin: 10px;
+    padding: 20px;
+}
+
+.container4{
+    
+    display: flex;
+    background: rgb(213, 213, 224);
+    flex-direction: row-reverse;
+}
+
+.container4 div{
+    background-color: rgb(182, 158, 158);
+    margin: 10px;
+    padding: 20px;
+}
+
+.container4 div:nth-child(4){
+    flex-grow: 4;
+}
+.container5 {
+    display: flex;
+    background: blue;
+    flex-direction: row;
+    justify-content: space-evenly
+} 
+
+.container5 div{
+    background-color: rgb(179, 161, 138);
+    margin: 10px;
+    padding: 20px;
+}
+
+.container6 {
+    display: flex;
+    background: blue;
+    flex-direction: row;
+    flex-wrap: wrap-reverse;
+} 
+
+.container6 div{
+    background-color: rgb(179, 161, 138);
+    margin: 10px;
+    padding: 20px;
+}
+.container7 {
+    display: flex;
+    background: blue;
+    flex-direction: row;
+    justify-content: flex-end;
+   
+} 
+
+.container7 div{
+    background-color: rgb(179, 161, 138);
+    margin: 10px;
+    padding: 20px;
+}
