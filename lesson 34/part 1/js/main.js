@@ -20,7 +20,7 @@ function ndryshoBackground(){
     document.querySelector('body').style.background=colors[Math.floor(Math.random()*colors.length)]
 
 }
-ndryshoBackground()
+
 
 
 function ndryshoEMRIN(){
@@ -28,4 +28,6 @@ function ndryshoEMRIN(){
 
 }
 
-ndryshoEMRIN()
+
+setInterval(ndryshoBackground,1000)
+setInterval(ndryshoEMRIN,1000)
